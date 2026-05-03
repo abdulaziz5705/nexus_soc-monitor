@@ -1,0 +1,76 @@
+# Git
+
+.git
+.gitignore
+
+# Python cache
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+
+venv/
+env/
+.venv/
+
+# Environment variables (maxfiy)
+
+.env
+.env.*
+
+# Django
+
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+static/
+
+# Logs
+
+*.log
+logs/
+
+# Tests / coverage
+
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+.nox/
+
+# Build files
+
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# IDE
+
+.vscode/
+.idea/
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Docker (keraksiz)
+
+Dockerfile*
+docker-compose*.yml
+
+# Node (agar frontend bo‘lsa)
+
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Temporary files
+
+*.swp
+*.swo
+*~
